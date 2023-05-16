@@ -28,7 +28,8 @@
       * to-read
       * list of books displayed for each status
       * books they've read that year
-![Screen Shot 2023-05-15 at 5 51 04 PM](https://github.com/haaannn123/greatCooks/assets/110621150/c023d5e7-732d-4f15-94ae-d8e3165871cf)
+![Screen Shot 2023-05-15 at 5 51 04 PM](https://github.com/haaannn123/greatCooks/assets/110621150/beba3a1c-56e5-409c-bddc-e5dfbc5ce8b4)
+
 
 ### BOOK DETAILS PAGE
 ![Screen Shot 2023-05-15 at 6 43 15 PM](https://github.com/haaannn123/greatCooks/assets/110621150/648ae507-3b06-40a5-a319-48e095b59cdf)
