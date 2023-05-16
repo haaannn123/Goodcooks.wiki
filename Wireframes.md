@@ -2,7 +2,11 @@
 <img width="1440" alt="Screen Shot 2023-05-16 at 12 34 15 AM" src="https://github.com/haaannn123/greatCooks/assets/110621150/8e64a8e9-07a3-4028-855f-dcd61fdd972a">
 
 ### LANDING PAGE WHEN A USER IS LOGGED IN:
-![Screen Shot 2023-05-15 at 5 28 14 PM](https://github.com/haaannn123/greatCooks/assets/110621150/3919a8ee-6d0a-4707-b0c1-256636224ac9)
+![Screen Shot 2023-05-15 at 5 28 14 PM](https://github.com/haaannn123/greatCooks/assets/110621150/e9840806-1625-4d1d-b6b5-e6568eb98d5d)
+
+### CREATE NEW BOOK FORM:
+<img width="753" alt="Screen Shot 2023-05-16 at 2 12 07 PM" src="https://github.com/haaannn123/greatCooks/assets/110621150/8f494cb1-d54c-451b-b64a-84dee52056d5">
+
 
 ### PROFILE BUTTON INCLUDES:
   * name
