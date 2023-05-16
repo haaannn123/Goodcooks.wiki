@@ -9,8 +9,10 @@
   * profile
   * quotes
   * ratings and reviews
+  * Friends they follow page
   * sign out
-![Screen Shot 2023-05-15 at 5 59 30 PM](https://github.com/haaannn123/greatCooks/assets/110621150/bd3ce8e3-eca1-4939-959f-970321bd4c2c)
+<img width="247" alt="Screen Shot 2023-05-16 at 1 54 17 PM" src="https://github.com/haaannn123/greatCooks/assets/110621150/733435c7-0b43-4f45-ad98-cc9b2164d78a">
+
 
 ### PROFILE PAGE DISPLAYS:
   * navbar
