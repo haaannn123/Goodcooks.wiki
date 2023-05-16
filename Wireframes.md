@@ -5,7 +5,8 @@
 ![Screen Shot 2023-05-15 at 5 28 14 PM](https://github.com/haaannn123/greatCooks/assets/110621150/e9840806-1625-4d1d-b6b5-e6568eb98d5d)
 
 ### CREATE NEW BOOK FORM:
-<img width="753" alt="Screen Shot 2023-05-16 at 2 12 07 PM" src="https://github.com/haaannn123/greatCooks/assets/110621150/8f494cb1-d54c-451b-b64a-84dee52056d5">
+<img width="769" alt="Screen Shot 2023-05-16 at 2 19 19 PM" src="https://github.com/haaannn123/greatCooks/assets/110621150/34870611-03f2-483e-b2ca-b21030da6829">
+
 
 
 ### PROFILE BUTTON INCLUDES:
