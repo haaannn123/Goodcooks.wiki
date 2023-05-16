@@ -34,5 +34,5 @@ Greatcooks, a social media app, is a website for users to share their favorite c
 * Users can upload images from their files.
 * Users will be able to upload a profile pic with AWS
 
-## 8. WEB SOCKETS
+### 8. WEB SOCKETS
 * Users will be able to message each other as well as message chefs aboout their books. 
