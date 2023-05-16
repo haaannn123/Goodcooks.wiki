@@ -1,0 +1,28 @@
+### LANDING PAGE WHEN A USER IS NOT LOGGED IN:
+<img width="1440" alt="Screen Shot 2023-05-16 at 12 34 15 AM" src="https://github.com/haaannn123/greatCooks/assets/110621150/8e64a8e9-07a3-4028-855f-dcd61fdd972a">
+
+### LANDING PAGE WHEN A USER IS LOGGED IN:
+![Screen Shot 2023-05-15 at 5 28 14 PM](https://github.com/haaannn123/greatCooks/assets/110621150/3919a8ee-6d0a-4707-b0c1-256636224ac9)
+
+### PROFILE BUTTON INCLUDES:
+  * name
+  * profile
+  * quotes
+  * ratings and reviews
+  * sign out
+![Screen Shot 2023-05-15 at 5 59 30 PM](https://github.com/haaannn123/greatCooks/assets/110621150/bd3ce8e3-eca1-4939-959f-970321bd4c2c)
+
+### PROFILE PAGE DISPLAYS:
+  * navbar
+  * profile-image
+  * first and last name
+  * bookshelf
+      * read
+      * currently-reading
+      * to-read
+      * list of books displayed for each status
+      * books they've read that year
+![Screen Shot 2023-05-15 at 5 51 04 PM](https://github.com/haaannn123/greatCooks/assets/110621150/c023d5e7-732d-4f15-94ae-d8e3165871cf)
+
+### BOOK DETAILS PAGE
+![Screen Shot 2023-05-15 at 6 43 15 PM](https://github.com/haaannn123/greatCooks/assets/110621150/648ae507-3b06-40a5-a319-48e095b59cdf)
