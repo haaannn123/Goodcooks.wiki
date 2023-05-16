@@ -32,7 +32,7 @@
 ![Screen Shot 2023-05-15 at 5 51 04 PM](https://github.com/haaannn123/greatCooks/assets/110621150/beba3a1c-56e5-409c-bddc-e5dfbc5ce8b4)
 
 ### ADD TO SHELF BUTTON DIRECTS TO THIS PAGE:
-<img width="783" alt="Screen Shot 2023-05-16 at 2 22 32 PM" src="https://github.com/haaannn123/greatCooks/assets/110621150/99f5f29b-b2ec-4ba7-a098-cdb469b41d7b">
+<img width="753" alt="Screen Shot 2023-05-16 at 2 25 33 PM" src="https://github.com/haaannn123/greatCooks/assets/110621150/bc5a28e5-835d-43c6-b549-2e68e63e2897">
 
 
 ### BOOK DETAILS PAGE
