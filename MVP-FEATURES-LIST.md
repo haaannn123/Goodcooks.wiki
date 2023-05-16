@@ -1,7 +1,7 @@
 # MVP Feature List
 Greatcooks, a social media app, is a website for users to share their favorite cookbooks. Users can add more books that they don't see, rate the book, and keep an overall status of their book for others to see!
 
-### 1. New account creation, log in, log out, and guest/demo login
+## 1. New account creation, log in, log out, and guest/demo login
 * New Users can sign up or use demo login
 * Users can sign in and sign out
 * Users can't use certain features without logging in(like adding the book to their bookshelf)
